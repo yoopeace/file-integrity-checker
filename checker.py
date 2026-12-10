@@ -1,7 +1,7 @@
 """
 파일 무결성 검사기 (File Integrity Checker)
 --------------------------------------------
-디지털 포렌식 기초 프로젝트
+학습용 프로젝트
 - SHA-256 해시로 파일 변조를 탐지합니다.
 
 사용법:
@@ -720,7 +720,6 @@ def run_verification(directory: str, exclude_dirs=None, allow_unsigned: bool = F
                      tool_files: ToolFiles | None = None) -> VerifyOutcome:
     """
     현재 상태와 스냅샷을 비교해 변조/추가/삭제된 파일을 찾고, 결과를 값으로 돌려줍니다.
-    이것이 디지털 포렌식의 핵심 개념입니다!
     화면에는 아무것도 출력하지 않습니다 (검사 기록 로그만 남깁니다).
 
     exclude_dirs 를 생략하면 스냅샷에 기록된 제외 설정을 그대로 씁니다.
